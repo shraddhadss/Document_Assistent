@@ -1,0 +1,15 @@
+PYTHON FILE AUTOMATION - STUDY NOTES
+Python allows developers to automate repetitive file operations. The pathlib
+module makes working with file paths convenient. The zipfile module creates
+compressed archives. An automated backup program can store copies of important
+files using timestamps and preserve an activity log.
+
+A checksum is a fixed-length value calculated from file contents. SHA-256
+generates a 256-bit digest, usually expressed as 64 hexadecimal characters.
+A file integrity monitor saves trusted checksums in a baseline and compares
+them with current checksums to detect changes. A checksum does not encrypt
+a file or identify who modified it.
+
+A generative language model produces text from instructions and context.
+A document assistant can extract text, supply it to a model, and generate
+summaries and questions. The output must be checked for factual accuracy.

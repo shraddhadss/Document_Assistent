@@ -1,0 +1,2 @@
+# Required only for PDF input; TXT works without extra Python packages.
+pypdf>=5,<7
